@@ -5,6 +5,7 @@
 * [Introduction](#introduction)
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download) 
+* [Using the collection](#using-the-collection)  
 
 # Introduction
 
