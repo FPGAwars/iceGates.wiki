@@ -12,6 +12,13 @@ These are examples of **some blocks** in this collection:
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/intro-01.png)
 
+# Installation in Icestudio  
+
+Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the icegates collection instead
+
+### Quick Download:
+* Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceGates/releases)
+* ...or get the ZIP file with the **latest changes** from the main branch: [iceGates-main.zip](https://github.com/FPGAwars/iceGates/archive/refs/heads/master.zip)
 
 # TODO
 
