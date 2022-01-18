@@ -32,10 +32,11 @@ All the blocks are **logic gates** with different inputs
 
 The **standar AND gate** has **2 inputs**. But there are AND gates with more inputs. In this figure **AND gates** with **2**,**3** and **4** **inputs** are shown:
 
-(Picture)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-01.png)
+
 
 ### TODO
-* And bit inputs of 1-bit: And2, and3
+
 
 # TODO
 
