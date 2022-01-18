@@ -24,7 +24,7 @@ Find **information about collections** and **how to install** them on this link:
 
 # Using the collection
 
-All the blocks are logic gates with different inputs
+All the blocks are **logic gates** with different inputs
 
 ## AND gates
 
