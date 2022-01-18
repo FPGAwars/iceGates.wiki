@@ -22,6 +22,13 @@ Find **information about collections** and **how to install** them on this link:
 * Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceGates/releases)
 * ...or get the ZIP file with the **latest changes** from the main branch: [iceGates-main.zip](https://github.com/FPGAwars/iceGates/archive/refs/heads/master.zip)
 
+# Using the collection
+
+All the blocks are logic gates with different inputs
+
+## AND gates
+
+
 # TODO
 
 -------
