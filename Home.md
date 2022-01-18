@@ -36,7 +36,7 @@ The **standar AND gate** has **2 inputs**. But there are AND gates with more inp
 
 
 ### TODO
-
+* Bus version: 2, 4, 8
 
 # TODO
 
