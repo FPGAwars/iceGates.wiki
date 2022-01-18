@@ -6,6 +6,13 @@
 
 # Introduction
 
+In this collection you will find the **logic gates**. Use this blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
+
+These are examples of some blocks of this collection:
+
+![]()
+
+
 # TODO
 
 -------
