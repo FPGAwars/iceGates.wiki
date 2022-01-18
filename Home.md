@@ -30,6 +30,12 @@ All the blocks are **logic gates** with different inputs
 
 ## AND gates
 
+The **standar AND gate** has **2 inputs**. But there are AND gates with more inputs. In this figure **AND gates** with **2**,**3** and **4** **inputs** are shown:
+
+(Picture)
+
+### TODO
+* And bit inputs of 1-bit: And2, and3
 
 # TODO
 
