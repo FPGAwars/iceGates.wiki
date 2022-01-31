@@ -36,7 +36,10 @@ The **standar AND gate** has **2 inputs**. But there are AND gates with more inp
 
 
 ### TODO
+* Exaple 1: And2 with buttons and LEDs
 * Bus version: 2, 4, 8
+* Example 2: And-bus2 buttons and LEDs
+
 
 # TODO
 
