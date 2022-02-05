@@ -30,15 +30,30 @@ All the blocks are **logic gates** with different inputs
 
 ## AND gates
 
+There are different types of Ands Gates: Standard, Bus and Enable
+
+### Standard AND gates
+
 The **standard AND gate** has **2 inputs**. But there are AND gates with more inputs. In this figure, **AND gates** with **2**,**3** and **4** **inputs** are shown:
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-01.png)
 
 
-### TODO
-* Exaple 1: And2 with buttons and LEDs
-* Bus version: 2, 4, 8
-* Example 2: And-bus2 buttons and LEDs
+#### Examples 1: And2 with buttons and LEDs
+
+TODO
+
+### Implementation
+
+TODO
+
+### Bus version
+
+TODO: 2, 4, 8
+
+#### Example 2: And-bus2 buttons and LEDs
+
+TODO
 
 
 # TODO
