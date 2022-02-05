@@ -7,6 +7,7 @@
   * [Quick Downloads](#quick-download) 
 * [Using the collection](#using-the-collection)  
   * [AND gates](#and-gates)  
+    * [Standard AND gates](#standard-and-gates)
 
 # Introduction
 
