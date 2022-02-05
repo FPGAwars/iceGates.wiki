@@ -7,7 +7,8 @@
   * [Quick Downloads](#quick-download) 
 * [Using the collection](#using-the-collection)  
   * [AND gates](#and-gates)  
-    * [Standard AND gates](#standard-and-gates)
+    * [Standard AND gates](#standard-and-gates)  
+    * [Example 1: AND2 with buttons and LEDs](#example-1-and2-with-buttons-and-leds)  
 
 # Introduction
 
@@ -40,7 +41,7 @@ The **standard AND gate** has **2 inputs**. But there are AND gates with more in
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-01.png)
 
 
-#### Examples 1: And2 with buttons and LEDs
+#### Example 1: And2 with buttons and LEDs
 
 TODO
 
