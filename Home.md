@@ -8,7 +8,7 @@
 * [Using the collection](#using-the-collection)  
   * [AND gates](#and-gates)  
     * [Standard AND gates](#standard-and-gates)  
-    * [Example 1: AND2 with buttons and LEDs](#example-1-and2-with-buttons-and-leds)  
+      * [Example 1: AND2 with buttons and LEDs](#example-1-and2-with-buttons-and-leds)  
 
 # Introduction
 
