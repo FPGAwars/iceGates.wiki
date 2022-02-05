@@ -30,7 +30,7 @@ All the blocks are **logic gates** with different inputs
 
 ## AND gates
 
-The **standar AND gate** has **2 inputs**. But there are AND gates with more inputs. In this figure, **AND gates** with **2**,**3** and **4** **inputs** are shown:
+The **standard AND gate** has **2 inputs**. But there are AND gates with more inputs. In this figure, **AND gates** with **2**,**3** and **4** **inputs** are shown:
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-01.png)
 
