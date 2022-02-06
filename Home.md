@@ -96,8 +96,6 @@ In this picture, three Bus-enable ANDs are shown: for 2, 4 and 8 bits Buses:
 
 Then `en` input bit is ANDed with any of the bits from the input BUS
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-07.png)
-
 # TODO
 
 * Example: 2-bits 3 constant is shown on the LEDs when the bus is enable pressing the SW1 button
