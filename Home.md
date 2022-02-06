@@ -64,7 +64,7 @@ You can **double click** on the block for displaying its implementation:
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-03.png)
 
 
-### Bus version
+### Bus input AND
 
 TODO: 2, 4, 8
 
