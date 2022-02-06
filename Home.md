@@ -69,9 +69,7 @@ You can **double click** on the block for displaying its implementation:
 
 The **AND gates** can also have the inputs as a **BUS**, instead of isolated wires. In this picture AND gates of **2**, **4** and **8 bits** input buses are shown:
 
-(Picture)
-
-TODO
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-04.png)
 
 #### Example 2: And-bus2 buttons and LEDs
 
