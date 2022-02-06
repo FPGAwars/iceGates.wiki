@@ -94,7 +94,7 @@ In this picture, three Bus-enable ANDs are shown: for 2, 4 and 8 bits Buses:
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-07.png)
 
-Then `en` input bit is ANDed with any of the bits from the input BUS
+The `en` input bit is ANDed with any of the bits from the input BUS
 
 # TODO
 
