@@ -90,5 +90,9 @@ All the BUS inpt ANDs are implemented using **standard ANDs** and **split** bloc
 
 # TODO
 
+* Bus-enable-AND: 2, 4, 8
+* Example: 2-bits 3 constant is shown on the LEDs when the bus is enable pressing the SW1 button
+
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
