@@ -81,6 +81,12 @@ In this example a **2-bit bus input AND** is shown. It is **equivalent to the ex
 
 #### Implementation
 
+All the BUS inpt ANDs are implemented using **standard ANDs** and **split** blocks. For example, this is the implementation of the BUS-AND2 gate:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-06.png)
+
+
+
 # TODO
 
 -------
