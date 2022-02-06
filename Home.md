@@ -88,7 +88,13 @@ All the BUS inpt ANDs are implemented using **standard ANDs** and **split** bloc
 
 ### Bus enable AND
 
-TODO
+This type of ANDs are used for enabling/disabling a BUS. When the `en` input is **1**, the BUS is enable and is shown as the output. When `en` is **0**, the output is **0** (Bus disabled)
+
+In this picture, three Bus-enable ANDs are shown: for 2, 4 and 8 bits Buses:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-07.png)
+
+Then `en` input bit is ANDed with any of the bits from the input BUS
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-07.png)
 
