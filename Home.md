@@ -74,9 +74,11 @@ The **AND gates** can also have the inputs as a **BUS**, instead of isolated wir
 
 #### Example 2: And-bus2 buttons and LEDs
 
-TODO
+In this example a **2-bit bus input AND** is shown. It is **equivalent to the example 1**: The LED is only turned on when the two buttons are pressed. But this time all the wires used are inside a 2-bit BUS, so the circuit is more compact and easy to read
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-05.png)
+
+#### Implementation
 
 # TODO
 
