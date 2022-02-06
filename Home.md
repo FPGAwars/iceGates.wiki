@@ -32,7 +32,7 @@ All the blocks are **logic gates** with different inputs
 
 ## AND gates
 
-There are different types of Ands Gates: Standard, Bus and Enable
+There are different types of And Gates: Standard, Bus and Enable
 
 ### Standard AND gates
 
