@@ -45,6 +45,8 @@ The **standard AND gate** has **2 inputs**. But there are AND gates with more in
 
 TODO
 
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-02.png)  
+
 #### Implementation
 
 TODO
