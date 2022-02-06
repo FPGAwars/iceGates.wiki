@@ -85,7 +85,7 @@ All the BUS inpt ANDs are implemented using **standard ANDs** and **split** bloc
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-06.png)
 
-
+### Bus enable AND
 
 # TODO
 
