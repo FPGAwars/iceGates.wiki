@@ -12,6 +12,7 @@
       * [Implementation](#implementation)  
     * [Bus input AND](#bus-input-and)  
       * [Example 2: And-bus2 buttons and LEDs](#example-2-and-bus2-buttons-and-leds)  
+      * [Implementation](#implementation-1)  
 
 # Introduction
 
