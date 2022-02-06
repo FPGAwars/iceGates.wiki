@@ -43,7 +43,8 @@ The **standard AND gate** has **2 inputs**. But there are AND gates with more in
 
 #### Example 1: And2 with buttons and LEDs
 
-TODO
+This example is available on the `File/Examples/01-AND-gate/Alhmabra-II/01-AND-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs AND gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is only ON when both buttons, SW1 and SW2 are pressed
+
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-02.png)  
 
