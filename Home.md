@@ -76,6 +76,7 @@ The **AND gates** can also have the inputs as a **BUS**, instead of isolated wir
 
 TODO
 
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-05.png)
 
 # TODO
 
