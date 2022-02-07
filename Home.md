@@ -101,7 +101,18 @@ TODO
 
 #### Implementation
 
+TODO
 
+### AND operator
+
+* Example
+* Implementation
+
+## OR gates
+
+* Standard OR
+* BUS Or
+* OR Operator
 
 # TODO
 
