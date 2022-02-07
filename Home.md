@@ -14,6 +14,7 @@
       * [Example 2: And-bus2 buttons and LEDs](#example-2-and-bus2-buttons-and-leds)  
       * [Implementation](#implementation-1)  
     * [Bus enable AND](#bus-enable-and)  
+      * [Example 3: AND Busen4 with a button and LEDs](#example-3-and-busen4--with-a-button-and-leds)  
 
 # Introduction
 
