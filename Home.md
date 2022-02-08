@@ -97,7 +97,9 @@ In this picture, three Bus-enable ANDs are shown: for 2, 4 and 8 bits Buses:
 
 #### Example 3: And-busen4  with a button and LEDs
 
-TODO
+In this example an **AND-Busen4 gate** is used for enabling a **4-bits bus**. The 4-bits number 0xF (1111 in binary) go throug the AND gate only if the enable input is 1. When the pushbutton SW1 is pressed, the AND is enabled and the 0xF value is shown on the LEDs. When the button is not pressed, all the LEDs are off
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-08.png)
 
 #### Implementation
 
