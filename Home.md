@@ -123,11 +123,16 @@ The AND gate can be used as an operator between two numbers of equal size in bit
 
 In this figure the **AND-op4** gate is shown:
 
-(Figure)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-10.png)
 
 
-* Example
-* Implementation
+#### Example
+
+TODO
+
+#### Implementation
+
+TODO
 
 ## OR gates
 
