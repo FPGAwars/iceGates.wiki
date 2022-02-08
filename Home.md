@@ -17,6 +17,7 @@
       * [Example 3: AND Busen4 with a button and LEDs](#example-3-and-busen4--with-a-button-and-leds)  
       * [Implementation](#implementation-2)  
     * [AND operator](#and-operator)  
+      * [Example 4: AND between two 4-bit numbers](#example-4-and-between-two-4-bit-numbers)  
 
 # Introduction
 
