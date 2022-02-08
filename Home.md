@@ -104,7 +104,10 @@ In this example an **AND-Busen4 gate** is used for enabling a **4-bits bus**. Th
 
 #### Implementation
 
-TODO
+Then AND Bus enable gates are implemented using **standard AND gates** and **split blocks**. The input bus is split into its individual wires. Each wire is ANDed with the enable input. In this figure it can be seen the implementation of the **AND-Busen4** gate:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-09.png)
+
 
 ### AND operator
 
