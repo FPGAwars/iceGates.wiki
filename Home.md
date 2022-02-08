@@ -112,6 +112,20 @@ Then AND Bus enable gates are implemented using **standard AND gates** and **spl
 
 ### AND operator
 
+The AND gate can be used as an operator between two numbers of equal size in bits. The AND operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the AND operation between them is the following 4-bits number: `0001`:
+
+```
+0101
+0011
+----
+0001
+```
+
+In this figure the **AND-op4** gate is shown:
+
+(Figure)
+
+
 * Example
 * Implementation
 
