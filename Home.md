@@ -126,7 +126,7 @@ In this figure the **AND-op4** gate is shown:
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-10.png)
 
 
-#### Example
+#### Example 4: AND between two 4-bit numbers
 
 TODO
 
