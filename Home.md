@@ -158,6 +158,8 @@ The **standard OR gate** has **2 inputs**. But there are OR gates with more inpu
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-01.png)
 
+#### Example 5: Or2 with buttons and LEDs
+
 TODO
 
 ### Bus input OR
