@@ -154,6 +154,8 @@ There are different types of Or Gates: Standard, Bus and Operator
 
 ### Standard OR
 
+The **standard OR gate** has **2 inputs**. But there are OR gates with more inputs. In this figure, **OR gates** with **2**,**3** and **4** **inputs** are shown:
+
 TODO
 
 ### Bus input OR
