@@ -149,9 +149,19 @@ The **AND-op2** gate is implemented by means of two standard AND gates, as shown
 
 ## OR gates
 
-* Standard OR
-* BUS Or
-* OR Operator
+There are different types of Or Gates: Standard, Bus and Operator
+
+### Standard OR
+
+TODO
+
+### Bus input OR
+
+TODO
+
+### OR operator
+
+TODO
 
 # TODO
 
