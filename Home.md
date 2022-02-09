@@ -168,7 +168,19 @@ This example is available on the `File/Examples/05-OR-gate/Alhmabra-II/05-OR-gat
 
 #### Implementation
 
-TODO
+As the logic gates are foundamental, all the blocks are implemented in **Verilog**. This is the implementation of the 2-inputs **OR** gate
+
+```verilog
+//-- OR Gate
+//-- Verilog implementation
+
+assign c = a | b;
+```
+
+You can **double click** on the block for displaying its implementation:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-03.png)
+
 
 ### Bus input OR
 
