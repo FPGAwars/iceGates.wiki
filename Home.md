@@ -161,6 +161,12 @@ The **standard OR gate** has **2 inputs**. But there are OR gates with more inpu
 
 #### Example 5: Or2 with buttons and LEDs
 
+This example is available on the `File/Examples/05-OR-gate/Alhmabra-II/05-OR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs OR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is ON when any of the buttons (or both) are pressed
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-02.png)
+
+#### Implementation
+
 TODO
 
 ### Bus input OR
