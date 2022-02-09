@@ -18,6 +18,7 @@
       * [Implementation](#implementation-2)  
     * [AND operator](#and-operator)  
       * [Example 4: AND between two 4-bit numbers](#example-4-and-between-two-4-bit-numbers)  
+      * [Implementation](#implementation-3)  
 
 # Introduction
 
