@@ -136,7 +136,15 @@ In this example the **AND-OP4** gate is used for doing and AND operation between
 
 #### Implementation
 
-TODO
+The **AND-opN** is implemented by spliting the two operators in their N wires, performing N AND operation between the bits and  
+joining the results into an output bus
+
+In this picture it is shown the implementation of the **AND-op4** gate. It is implemented by means of two AND-op2 gates
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-12.png)
+
+The **AND-op2** gate is implemented by means of two standard AND gates, as shown in this figure:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-12.png)
 
 ## OR gates
 
