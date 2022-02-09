@@ -23,6 +23,7 @@
     * [Standard OR](#standard-or)  
       * [Example 5: OR2 with buttons and LEDs](#example-5-or2-with-buttons-and-leds)  
       * [Implementation](#implementation-4)  
+    * [Bus input OR](#bus-input-or)  
 
 # Introduction
 
