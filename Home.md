@@ -144,7 +144,7 @@ In this picture it is shown the implementation of the **AND-op4** gate. It is im
 
 The **AND-op2** gate is implemented by means of two standard AND gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-12.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-13.png)
 
 ## OR gates
 
