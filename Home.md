@@ -20,6 +20,7 @@
       * [Example 4: AND between two 4-bit numbers](#example-4-and-between-two-4-bit-numbers)  
       * [Implementation](#implementation-3)  
   * [OR gates](#or-gates)  
+    * [Standard OR](#standard-or)  
 
 # Introduction
 
