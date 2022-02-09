@@ -129,7 +129,9 @@ In this figure the **AND-op4** gate is shown:
 
 #### Example 4: AND between two 4-bit numbers
 
-TODO
+In this example the **AND-OP4** gate is used for doing and AND operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is alwais `1010`
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-11.png)
 
 #### Implementation
 
