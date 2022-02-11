@@ -189,6 +189,8 @@ The **OR gates** can also have the inputs as a **BUS**, instead of isolated wire
 
 ![]()
 
+(Picture)
+
 ### OR operator
 
 TODO
