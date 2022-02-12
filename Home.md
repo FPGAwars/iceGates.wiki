@@ -25,6 +25,7 @@
       * [Implementation](#implementation-4)  
     * [Bus input OR](#bus-input-or)  
       * [Example 6: OR2-BUS buttons and LEDs](#example-6-or-bus2-buttons-and-leds)  
+      * [Implementation](#implementation-5)  
 
 # Introduction
 
