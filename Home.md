@@ -199,9 +199,9 @@ In this example a **2-bit bus input OR** is shown. It is **equivalent to the exa
 
 #### Implementation
 
-All the BUS inpt ANDs are implemented using **standard ANDs** and **split** blocks. For example, this is the implementation of the BUS-AND2 gate:
+All the BUS inpt ORs are implemented using **standard ORs** and **split** blocks. For example, this is the implementation of the BUS-OR2 gate:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-06.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-06.png)
 
 ### OR operator
 
