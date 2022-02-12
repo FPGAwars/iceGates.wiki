@@ -225,16 +225,16 @@ In this figure the **OR-op4** gate is shown:
 
 In this example the **OR-OP4** gate is used for doing and OR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is alwais `1010`
 
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-08.png)
+
+#### Implementation
+
 * TODO
-  * Or-op4
   * Or-op5
   * Or-op6
   * Or-op7
   * Or-op8
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-11.png)
-
-#### Implementation
 
 The **AND-opN** is implemented by spliting the two operators in their N wires, performing N AND operation between the bits and  
 joining the results into an output bus
