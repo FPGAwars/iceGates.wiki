@@ -217,7 +217,7 @@ The OR gate can be used as an operator between two numbers of equal size in bits
 
 In this figure the **OR-op4** gate is shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-10.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-07.png)
 
 
 #### Example 7: AND between two 4-bit numbers
