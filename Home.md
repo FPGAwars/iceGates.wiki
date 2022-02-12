@@ -226,7 +226,6 @@ In this figure the **OR-op4** gate is shown:
 In this example the **OR-OP4** gate is used for doing and OR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is alwais `1010`
 
 * TODO
-  * Or-op3
   * Or-op4
   * Or-op5
   * Or-op6
