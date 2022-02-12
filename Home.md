@@ -27,6 +27,7 @@
       * [Example 6: OR2-BUS buttons and LEDs](#example-6-or-bus2-buttons-and-leds)  
       * [Implementation](#implementation-5)  
     * [OR Operator](#or-operator)  
+      * [Example 7: OR between two 4 bit numbers](#example-7-or-between-two-4-bit-numbers)  
 
 # Introduction
 
