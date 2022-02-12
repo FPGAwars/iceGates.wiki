@@ -189,6 +189,18 @@ The **OR gates** can also have the inputs as a **BUS**, instead of isolated wire
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-04.png)
 
+#### Example 6: Or-bus2 buttons and LEDs
+
+In this example a **2-bit bus input OR** is shown. It is **equivalent to the example 5**: The LED is ON when any of the buttons (or both) are pressed. But this time all the wires used are inside a 2-bit BUS, so the circuit is more compact and easy to read
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-05.png)
+
+#### Implementation
+
+All the BUS inpt ANDs are implemented using **standard ANDs** and **split** blocks. For example, this is the implementation of the BUS-AND2 gate:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-06.png)
+
 ### OR operator
 
 TODO
