@@ -187,9 +187,7 @@ You can **double click** on the block for displaying its implementation:
 
 The **OR gates** can also have the inputs as a **BUS**, instead of isolated wires. In this picture OR gates of **2**, **4** and **8 bits** input buses are shown:
 
-![]()
-
-(Picture)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-04.png)
 
 ### OR operator
 
