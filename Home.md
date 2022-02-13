@@ -307,6 +307,16 @@ In this picture it is shown the implementation of the **NOT-4** gate. It is impl
 
 ## XOR gates
 
+There are two types of Xor Gates: Standard  and Operator
+
+### Standard XOR
+
+The **standard XOR gate** has **2 inputs**:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-01.png)
+
+#### Example 5: Or2 with buttons and LEDs
+
 ### Standard XOR
 
 TODO
