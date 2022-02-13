@@ -381,15 +381,72 @@ The **XOR-op2** gate is implemented by means of two standard XOR gates, as shown
 
 ## XNOR gate
 
-TODO
+There are two types of Xnor Gates: Standard  and Operator
 
 ### Standard XNOR
 
-TODO
-
-### XNOR Operator
+The **standard XNOR gate** has **2 inputs**:
 
 TODO
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-01.png)
+
+#### Example 10: XOR with buttons and one LED
+
+This example is available on the `File/Examples/10-XOR-gate/Alhmabra-II/10-XOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs XOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-02.png)
+
+#### Implementation
+
+The XOR gate can be constructed from previous gates (AND, OR, NOT). But it can also be implemented using **Verilog**:
+
+```verilog
+//-- XOR gate
+//-- Verilog implementation
+
+assign c = a ^ b;
+```
+
+You can **double click** on the block for displaying its implementation:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-03.png)
+
+
+### XOR Operator
+
+The XOR gate can be used as an operator between two numbers of equal size in bits. The XOR operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the OR operation between them is the following 4-bits number: `0110`:
+
+```
+0101
+0011
+----
+0110
+```
+
+In this figure the **XOR-op4** gate is shown:
+
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-04.png)
+
+
+#### Example 11: XOR between two 4-bit numbers
+
+In this example the **XOR-OP4** gate is used for doing and XOR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is always `1010`
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-05.png)
+
+#### Implementation
+
+The **XOR-opN** is implemented by spliting the two operators in their N wires, performing N XOR operations between the bits and  
+joining the results into an output bus
+
+In this picture it is shown the implementation of the **XOR-op4** gate. It is implemented by means of two OR-op2 gates
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-06.png)
+
+The **XOR-op2** gate is implemented by means of two standard XOR gates, as shown in this figure:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-07.png)
 
 ## Other gates
 
