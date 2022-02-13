@@ -354,12 +354,13 @@ The XOR gate can be used as an operator between two numbers of equal size in bit
 
 In this figure the **XOR-op4** gate is shown:
 
-TODO
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-07.png)
 
 
-#### Example 7: OR between two 4-bit numbers
+#### Example 11: XOR between two 4-bit numbers
+
+TODO
 
 In this example the **OR-OP4** gate is used for doing and OR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is always `1010`
 
