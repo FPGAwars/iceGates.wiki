@@ -250,7 +250,7 @@ There are two types of NOT Gates: Standard and Operator
 
 The **standard NOT gate** has only **1 input**: 
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-01.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-01.png)
 
 #### Example 8: NOT with button and a LED
 
