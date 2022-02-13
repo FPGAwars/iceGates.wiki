@@ -393,11 +393,9 @@ The **standard XNOR gate** has **2 inputs**:
 
 #### Example 12: XNOR with buttons and one LED
 
-TODO
+This example is available on the `File/Examples/12-XNOR-gate/Alhmabra-II/12-XNOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs XNOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board
 
-This example is available on the `File/Examples/10-XOR-gate/Alhmabra-II/10-XOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs XOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board
-
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-02.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-02.png)
 
 #### Implementation
 
