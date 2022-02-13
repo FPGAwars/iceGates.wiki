@@ -44,6 +44,7 @@
       * [Example 11: XOR between two 4-bit numbers](#example-11-xor-between-two-4-bit-numbers)  
       * [Implementation](#implementation-10)  
   * [XNOR gates](https://github.com/FPGAwars/iceGates/wiki#xnor-gate)  
+    * [Standard XNOR](#standard-xnor)  
 
 # Introduction
 
