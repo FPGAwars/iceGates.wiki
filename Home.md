@@ -40,8 +40,8 @@
     * [Standard XOR](#standard-xor)  
       * [Example 10: XOR with buttons and one LED](#example-10-xor-with-buttons-and-one-led)  
       * [Implementation](#implementation-9)  
-  * [XOR operator](#xor-operator)  
-    * [Example 11: XOR between two 4-bit numbers](#example-11-xor-between-two-4-bit-numbers)  
+    * [XOR operator](#xor-operator)  
+      * [Example 11: XOR between two 4-bit numbers](#example-11-xor-between-two-4-bit-numbers)  
 
 # Introduction
 
