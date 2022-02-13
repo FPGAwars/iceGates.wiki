@@ -33,6 +33,7 @@
     * [Standard NOT](#standard-not)  
       * [Example 8: NOT with button and a LED](#example-8-not-with-button-and-a-led)  
       * [Implementation](#implementation-7)  
+    * [Not operator](#not-operator)  
 
 # Introduction
 
