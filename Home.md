@@ -247,6 +247,13 @@ The **OR-op2** gate is implemented by means of two standard OR gates, as shown i
 There are two types of NOT Gates: Standard and Operator
 
 ### Standard NOT
+
+The **standard NOT gate** has only **1 input**: 
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-01.png)
+
+#### Example 8: NOT with button and a LED
+
 TODO
 
 ### NOT Operator
@@ -283,9 +290,6 @@ TODO
 
 
 # TODO
-
-* Or-op7
-* Or-op8
 
 
 -------
