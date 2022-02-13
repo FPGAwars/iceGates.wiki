@@ -255,6 +255,25 @@ The **standard NOT gate** has only **1 input**:
 
 #### Example 8: NOT with button and a LED
 
+This example is available on the `File/Examples/08-NOT-gate/Alhmabra-II/08-NOT-button-LED menu`. It is an example of manually testing a **NOT** gate with one button and one **LED**, for the **Alhambra-II** ICE40 FPGA board. When the button is not pressed, LED is ON. When the button SW1 is pressed, the LED turns OFF
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-02.png)
+
+#### Implementation
+
+As the logic gates are foundamental, all the blocks are implemented in **Verilog**. This is the implementation of the 2-inputs **OR** gate
+
+```verilog
+//-- OR Gate
+//-- Verilog implementation
+
+assign c = a | b;
+```
+
+You can **double click** on the block for displaying its implementation:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-03.png)
+
 TODO
 
 ### NOT Operator
