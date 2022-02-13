@@ -257,7 +257,7 @@ The **standard NOT gate** has only **1 input**:
 
 This example is available on the `File/Examples/08-NOT-gate/Alhmabra-II/08-NOT-button-LED menu`. It is an example of manually testing a **NOT** gate with one button and one **LED**, for the **Alhambra-II** ICE40 FPGA board. When the button is not pressed, LED is ON. When the button SW1 is pressed, the LED turns OFF
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-02.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-02.png)
 
 #### Implementation
 
