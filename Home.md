@@ -317,9 +317,11 @@ The **standard XOR gate** has **2 inputs**:
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-01.png)
 
-#### Example 5: Or2 with buttons and LEDs
+#### Example 10: XOr with buttons and one LED
 
-### Standard XOR
+TODO
+
+### Standard XNOR
 
 TODO
 
