@@ -276,6 +276,21 @@ You can **double click** on the block for displaying its implementation:
 
 ### NOT Operator
 
+The NOT gate can be used as an unary operator. What it does it to invert all the bits of the input number. For example, given this 4-bits number `0101`, the result of the NOT operation the following 4-bits number: `1010`
+
+```
+0101
+---- NOT
+1010
+```
+
+In this figure the **NOT-4** gate is shown:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-07.png)
+
+
+#### Example 9: NOT of a 4-bit number
+
 TODO
 
 ## XOR gates
