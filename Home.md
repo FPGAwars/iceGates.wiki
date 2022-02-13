@@ -375,7 +375,7 @@ In this picture it is shown the implementation of the **OR-op4** gate. It is imp
 
 The **OR-op2** gate is implemented by means of two standard OR gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-10.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-04.png)
 
 ## XNOR gate
 
