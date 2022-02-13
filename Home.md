@@ -45,7 +45,8 @@
       * [Implementation](#implementation-10)  
   * [XNOR gates](https://github.com/FPGAwars/iceGates/wiki#xnor-gate)  
     * [Standard XNOR](#standard-xnor)  
-    * [Example 12: XNOR with buttons and one LED](#example-12-xnor-with-buttons-and-one-led)  
+      * [Example 12: XNOR with buttons and one LED](#example-12-xnor-with-buttons-and-one-led)  
+      * [Implementation](#implementation-11)  
 
 # Introduction
 
