@@ -38,6 +38,7 @@
       * [Implementation](#implementation-8)  
   * [XOR gates](#xor-gates)  
     * [Standard XOR](#standard-xor)  
+    * [](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-01.png)
 
 # Introduction
 
@@ -314,9 +315,7 @@ There are two types of Xor Gates: Standard  and Operator
 
 The **standard XOR gate** has **2 inputs**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-01.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-01.png)
 
 #### Example 5: Or2 with buttons and LEDs
 
