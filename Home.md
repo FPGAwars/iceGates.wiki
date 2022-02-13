@@ -34,6 +34,7 @@
       * [Example 8: NOT with button and a LED](#example-8-not-with-button-and-a-led)  
       * [Implementation](#implementation-7)  
     * [Not operator](#not-operator)  
+      * [Example 9: Not of a 4-bit number](#example-9-not-of-a-4-bit-number)  
 
 # Introduction
 
