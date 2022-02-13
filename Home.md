@@ -230,26 +230,23 @@ In this example the **OR-OP4** gate is used for doing and OR operation between t
 
 #### Implementation
 
+The **OR-opN** is implemented by spliting the two operators in their N wires, performing N OR operations between the bits and  
+joining the results into an output bus
+
+In this picture it is shown the implementation of the **OR-op4** gate. It is implemented by means of two OR-op2 gates
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-09.png)
+
+The **OR-op2** gate is implemented by means of two standard OR gates, as shown in this figure:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-10.png)
+
+# TODO
+
 * TODO
   * Or-op5
   * Or-op6
   * Or-op7
   * Or-op8
-
-
-The **AND-opN** is implemented by spliting the two operators in their N wires, performing N AND operation between the bits and  
-joining the results into an output bus
-
-In this picture it is shown the implementation of the **AND-op4** gate. It is implemented by means of two AND-op2 gates
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-12.png)
-
-The **AND-op2** gate is implemented by means of two standard AND gates, as shown in this figure:
-
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-13.png)
-
-# TODO
-
-
 
 
 -------
