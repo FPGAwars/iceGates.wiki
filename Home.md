@@ -356,7 +356,7 @@ The XOR gate can be used as an operator between two numbers of equal size in bit
 In this figure the **XOR-op4** gate is shown:
 
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-07.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-04.png)
 
 
 #### Example 11: XOR between two 4-bit numbers
