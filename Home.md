@@ -38,7 +38,7 @@
       * [Implementation](#implementation-8)  
   * [XOR gates](#xor-gates)  
     * [Standard XOR](#standard-xor)  
-    * [](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-01.png)
+    * [Example 10: XOR with buttons and one LED](#example-10-xor-with-buttons-and-one-led)  
 
 # Introduction
 
