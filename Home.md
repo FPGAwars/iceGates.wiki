@@ -343,7 +343,39 @@ You can **double click** on the block for displaying its implementation:
 
 ### XOR Operator
 
+The XOR gate can be used as an operator between two numbers of equal size in bits. The XOR operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the OR operation between them is the following 4-bits number: `0110`:
+
+```
+0101
+0011
+----
+0110
+```
+
+In this figure the **XOR-op4** gate is shown:
+
 TODO
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-07.png)
+
+
+#### Example 7: OR between two 4-bit numbers
+
+In this example the **OR-OP4** gate is used for doing and OR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is always `1010`
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-08.png)
+
+#### Implementation
+
+The **OR-opN** is implemented by spliting the two operators in their N wires, performing N OR operations between the bits and  
+joining the results into an output bus
+
+In this picture it is shown the implementation of the **OR-op4** gate. It is implemented by means of two OR-op2 gates
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-09.png)
+
+The **OR-op2** gate is implemented by means of two standard OR gates, as shown in this figure:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-10.png)
 
 ## XNOR gate
 
