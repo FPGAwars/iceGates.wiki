@@ -253,13 +253,41 @@ TODO
 
 TODO
 
+## XOR gates
+
+### Standard XOR
+
+TODO
+
+### XOR Operator
+
+TODO
+
+## XNOR gate
+
+TODO
+
+### Standard XNOR
+
+TODO
+
+### XNOR Operator
+
+TODO
+
+## Other gates
+
+### NAND
+
+### NOR
+
+
 # TODO
 
-* TODO
-  * Or-op5
-  * Or-op6
-  * Or-op7
-  * Or-op8
+* Or-op5
+* Or-op6
+* Or-op7
+* Or-op8
 
 
 -------
