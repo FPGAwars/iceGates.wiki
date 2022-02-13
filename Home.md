@@ -368,17 +368,15 @@ In this example the **XOR-OP4** gate is used for doing and XOR operation between
 
 #### Implementation
 
-TODO
-
-The **OR-opN** is implemented by spliting the two operators in their N wires, performing N OR operations between the bits and  
+The **XOR-opN** is implemented by spliting the two operators in their N wires, performing N XOR operations between the bits and  
 joining the results into an output bus
 
-In this picture it is shown the implementation of the **OR-op4** gate. It is implemented by means of two OR-op2 gates
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-09.png)
+In this picture it is shown the implementation of the **XOR-op4** gate. It is implemented by means of two OR-op2 gates
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-06.png)
 
-The **OR-op2** gate is implemented by means of two standard OR gates, as shown in this figure:
+The **XOR-op2** gate is implemented by means of two standard XOR gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-04.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-07.png)
 
 ## XNOR gate
 
