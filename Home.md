@@ -31,6 +31,7 @@
       * [Implementation](#implementation-6)  
   * [NOT gates](#not-gates)  
     * [Standard NOT](#standard-not)  
+      * [Example 8: NOT with button and a LED](#example-8-not-with-button-and-a-led)  
 
 # Introduction
 
