@@ -40,6 +40,7 @@
     * [Standard XOR](#standard-xor)  
       * [Example 10: XOR with buttons and one LED](#example-10-xor-with-buttons-and-one-led)  
       * [Implementation](#implementation-9)  
+  * [XOR operator](#xor-operator)  
 
 # Introduction
 
