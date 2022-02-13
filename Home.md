@@ -284,7 +284,6 @@ TODO
 
 # TODO
 
-* Or-op6
 * Or-op7
 * Or-op8
 
