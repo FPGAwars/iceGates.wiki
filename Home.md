@@ -37,6 +37,7 @@
       * [Example 9: Not of a 4-bit number](#example-9-not-of-a-4-bit-number)  
       * [Implementation](#implementation-8)  
   * [XOR gates](#xor-gates)  
+    * [Standard XOR](#standard-xor)  
 
 # Introduction
 
