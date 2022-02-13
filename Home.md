@@ -321,6 +321,8 @@ The **standard XOR gate** has **2 inputs**:
 
 TODO
 
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-02.png)
+
 ### Standard XNOR
 
 TODO
