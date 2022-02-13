@@ -289,10 +289,19 @@ In this figure the **NOT-4** gate is shown:
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-04.png)
 
-
 #### Example 9: NOT of a 4-bit number
 
-TODO
+In this example the **NOT-4** gate is used for inverting the bits of a 4-bits number. If the buton is not pressed, the operand a is `0000`, so that all the **LEDs** are **ON**. When the button is pressed the operand is `0101`. The result is the number`1010` that is shown on the LEDS
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-05.png)
+
+#### Implementation
+
+The **NOT-N** is implemented by spliting the input number into their **N wires**, and inverting each bit. Then, the N results are joined into an output bus
+
+In this picture it is shown the implementation of the **NOT-4** gate. It is implemented by means of four standard NOT gates
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-06.png)
 
 ## XOR gates
 
