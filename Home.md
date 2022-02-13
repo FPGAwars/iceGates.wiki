@@ -286,7 +286,7 @@ The NOT gate can be used as an unary operator. What it does it to invert all the
 
 In this figure the **NOT-4** gate is shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-07.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-04.png)
 
 
 #### Example 9: NOT of a 4-bit number
