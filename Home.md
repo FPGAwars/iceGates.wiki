@@ -30,6 +30,7 @@
       * [Example 7: OR between two 4 bit numbers](#example-7-or-between-two-4-bit-numbers)  
       * [Implementation](#implementation-6)  
   * [NOT gates](#not-gates)  
+    * [Standard NOT](#standard-not)  
 
 # Introduction
 
