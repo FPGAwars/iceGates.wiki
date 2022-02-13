@@ -319,11 +319,27 @@ The **standard XOR gate** has **2 inputs**:
 
 #### Example 10: XOR with buttons and one LED
 
-TODO
+This example is available on the `File/Examples/10-XOR-gate/Alhmabra-II/10-XOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs XOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-02.png)
 
+#### Implementation
+
+The XOR gate can be constructed from previous gates (AND, OR, NOT). But it can also be implemented using **Verilog**:
+
+```verilog
+//-- XOR gate
+//-- Verilog implementation
+
+assign c = a ^ b;
+```
+
+You can **double click** on the block for displaying its implementation:
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-03.png)
+
 ### Standard XNOR
+
 
 TODO
 
