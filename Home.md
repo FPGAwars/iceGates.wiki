@@ -265,17 +265,13 @@ This example is available on the `File/Examples/08-NOT-gate/Alhmabra-II/08-NOT-b
 As the NOT gate is foundamental, it is implemented in **Verilog**:
 
 ```verilog
-//-- OR Gate
-//-- Verilog implementation
-
-assign c = a | b;
+//-- NOT Gate
+assign q = ~a;
 ```
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-03.png)
-
-TODO
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-03.png)
 
 ### NOT Operator
 
