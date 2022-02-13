@@ -262,7 +262,7 @@ This example is available on the `File/Examples/08-NOT-gate/Alhmabra-II/08-NOT-b
 
 #### Implementation
 
-As the logic gates are foundamental, all the blocks are implemented in **Verilog**. This is the implementation of the 2-inputs **OR** gate
+As the NOT gate is foundamental, it is implemented in **Verilog**:
 
 ```verilog
 //-- OR Gate
