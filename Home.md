@@ -38,7 +38,8 @@
       * [Implementation](#implementation-8)  
   * [XOR gates](#xor-gates)  
     * [Standard XOR](#standard-xor)  
-    * [Example 10: XOR with buttons and one LED](#example-10-xor-with-buttons-and-one-led)  
+      * [Example 10: XOR with buttons and one LED](#example-10-xor-with-buttons-and-one-led)  
+      * [Implementation](#implementation-9)  
 
 # Introduction
 
