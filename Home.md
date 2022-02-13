@@ -42,6 +42,7 @@
       * [Implementation](#implementation-9)  
     * [XOR operator](#xor-operator)  
       * [Example 11: XOR between two 4-bit numbers](#example-11-xor-between-two-4-bit-numbers)  
+      * [Implementation](#implementation-10)  
 
 # Introduction
 
