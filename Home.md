@@ -400,21 +400,16 @@ This example is available on the `File/Examples/12-XNOR-gate/Alhmabra-II/12-XNOR
 
 #### Implementation
 
-The XOR gate can be constructed from previous gates (AND, OR, NOT). But it can also be implemented using **Verilog**:
-
-```verilog
-//-- XOR gate
-//-- Verilog implementation
-
-assign c = a ^ b;
-```
+The XNOR gate is implemented using other blocks: the XOR and NOT 
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-03.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-03.png)
 
 
-### XOR Operator
+### XNOR Operator
+
+TODO
 
 The XOR gate can be used as an operator between two numbers of equal size in bits. The XOR operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the OR operation between them is the following 4-bits number: `0110`:
 
