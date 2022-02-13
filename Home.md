@@ -336,12 +336,8 @@ assign c = a ^ b;
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-03.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-03.png)
 
-### Standard XNOR
-
-
-TODO
 
 ### XOR Operator
 
