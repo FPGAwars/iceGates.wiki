@@ -51,6 +51,7 @@
       * [Example 13: XNOR between two 4 bit numbers](#example-13-xnor-between-two-4-bit-numbers)  
       * [Implementation](#implementation-12)  
     * [NAND gate](#nand-gate)  
+      * [Example 14: NAND with buttons and one LED](#example-14-nand-with-buttons-and-one-led)  
 
 # Introduction
 
