@@ -447,6 +447,10 @@ The **XNOR-op2** gate is implemented by means of two standard XNOR gates, as sho
 
 ## NAND Gate
 
+The **NAND Gate** is an **AND gate** connected to a **NOT gate**. This gate is important because all the other can be implemented by connecting only NANDs gates. This is a 2 inputs NAND gate:  
+
+(Picture)
+
 TODO
 
 ### Example 14: NAND with buttons and one LED
