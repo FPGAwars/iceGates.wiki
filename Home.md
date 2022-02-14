@@ -438,8 +438,6 @@ joining the results into an output bus
 
 In this picture it is shown the implementation of the **XNOR-op4** gate. It is implemented by means of two XNOR-op2 gates
 
-TODO
-
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-06.png)
 
 The **XNOR-op2** gate is implemented by means of two standard XNOR gates, as shown in this figure:
