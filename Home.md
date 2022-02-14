@@ -421,10 +421,7 @@ The XNOR gate can be used as an operator between two numbers of equal size in bi
 
 In this figure the **XNOR-op4** gate is shown:
 
-TODO
-
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-04.png)
-
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-04.png)
 
 #### Example 11: XOR between two 4-bit numbers
 
