@@ -449,7 +449,7 @@ The **XNOR-op2** gate is implemented by means of two standard XNOR gates, as sho
 
 TODO
 
-## NOR
+## NOR Gate
 
 TODO
 
