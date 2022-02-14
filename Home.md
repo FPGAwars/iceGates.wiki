@@ -48,6 +48,7 @@
       * [Example 12: XNOR with buttons and one LED](#example-12-xnor-with-buttons-and-one-led)  
       * [Implementation](#implementation-11)  
     * [XNOR operator](https://github.com/FPGAwars/iceGates/wiki#xnor-operator)  
+      * [Example 13: XNOR between two 4 bit numbers](#example-13-xnor-between-two-4-bit-numbers)  
 
 # Introduction
 
