@@ -440,11 +440,11 @@ In this picture it is shown the implementation of the **XNOR-op4** gate. It is i
 
 TODO
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-06.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-06.png)
 
 The **XNOR-op2** gate is implemented by means of two standard XNOR gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-07.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-07.png)
 
 ## Other gates
 
