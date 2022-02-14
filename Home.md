@@ -350,7 +350,7 @@ You can **double click** on the block for displaying its implementation:
 
 ### XOR Operator
 
-The XOR gate can be used as an operator between two numbers of equal size in bits. The XOR operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the OR operation between them is the following 4-bits number: `0110`:
+The XOR gate can be used as an operator between two numbers of equal size in bits. The XOR operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the XOR operation between them is the following 4-bits number: `0110`:
 
 ```
 0101
@@ -410,19 +410,18 @@ You can **double click** on the block for displaying its implementation:
 
 ### XNOR Operator
 
-TODO
-
-The XOR gate can be used as an operator between two numbers of equal size in bits. The XOR operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the OR operation between them is the following 4-bits number: `0110`:
+The XNOR gate can be used as an operator between two numbers of equal size in bits. The XNOR operation is performed between each bit of the two input number. For example, given this 4-bits numbers: `0101` and `0011`, the result of the XNOR operation between them is the following 4-bits number: `1001`. The meaning of the XNOR is **equal**. The corresponding bit is 1 if the two bits are equal. It is 0 if the bits are different
 
 ```
 0101
 0011
 ----
-0110
+1001
 ```
 
-In this figure the **XOR-op4** gate is shown:
+In this figure the **XNOR-op4** gate is shown:
 
+TODO
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-04.png)
 
