@@ -444,14 +444,13 @@ The **XNOR-op2** gate is implemented by means of two standard XNOR gates, as sho
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-07.png)
 
-## Other gates
+## NAND Gate
 
-### NAND
+TODO
 
-### NOR
+## NOR
 
-
-# TODO
+TODO
 
 
 -------
