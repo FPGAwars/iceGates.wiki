@@ -428,11 +428,11 @@ In this figure the **XNOR-op4** gate is shown:
 
 In this example the **XNOR-OP4** gate is used for doing and XNOR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is always `1010`
 
-TODO
-
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-05.png)
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-05.png)
 
 #### Implementation
+
+TODO
 
 The **XOR-opN** is implemented by spliting the two operators in their N wires, performing N XOR operations between the bits and  
 joining the results into an output bus
