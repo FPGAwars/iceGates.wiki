@@ -449,7 +449,17 @@ The **XNOR-op2** gate is implemented by means of two standard XNOR gates, as sho
 
 TODO
 
+### Example 14: NAND with buttons and one LED
+
+### Implementation
+
 ## NOR Gate
+
+### Example 15: NOR with buttons and one LED
+
+### Implementation
+
+
 
 TODO
 
