@@ -50,6 +50,7 @@
     * [XNOR operator](https://github.com/FPGAwars/iceGates/wiki#xnor-operator)  
       * [Example 13: XNOR between two 4 bit numbers](#example-13-xnor-between-two-4-bit-numbers)  
       * [Implementation](#implementation-12)  
+    * [NAND gate](#nand-gate)  
 
 # Introduction
 
