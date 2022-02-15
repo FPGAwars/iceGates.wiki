@@ -53,6 +53,7 @@
     * [NAND gate](#nand-gate)  
       * [Example 14: NAND with buttons and one LED](#example-14-nand-with-buttons-and-one-led)  
       * [Implementation](#implementation-13)  
+    * [NOR gate](#nor-gate)  
 
 # Introduction
 
