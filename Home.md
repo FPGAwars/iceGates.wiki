@@ -475,17 +475,16 @@ The **NOR Gate** is an **OR gate** connected to a **NOT gate**. This gate is imp
 
 ### Example 15: NOR with buttons and one LED
 
-This example is available on the `File/Examples/14-NAND-gate/Alhmabra-II/14-NAND-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs NAND gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is only OFF when both buttons, SW1 and SW2 are pressed
+This example is available on the `File/Examples/15-NOR-gate/Alhmabra-II/15-NOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs NOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is OFF when any button (or both) are pressed
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nand-02.png)  
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-02.png)  
 
 
 ### Implementation
 
+The **NOR** gate is implemented by connecting the OR and NOT gates
 
-
-TODO
-
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-03.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
