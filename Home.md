@@ -56,6 +56,9 @@
     * [NOR gate](#nor-gate)  
       * [Example 15: NOR with buttons and one LED](#example-15-nor-with-buttons-and-one-led)  
       * [Implementation](#implementation-14)  
+* [Translations](#translations)  
+* [Organization of the collection](#organization-of-the-collection)  
+* [Contributing to the collection](#contributing-to-the-collection)  
 
 # Introduction
 
@@ -486,6 +489,59 @@ This example is available on the `File/Examples/15-NOR-gate/Alhmabra-II/15-NOR-g
 The **NOR** gate is implemented by connecting the OR and NOT gates
 
 ![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-03.png)
+
+# Translations
+
+The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/translation-01.png)
+
+# Organization of the collection
+
+The **Organization of this collections** is exactly the same than all the other collections. It consist of the following **folders**:
+
+* `blocks`: This is were the **icestudio blocks** are located, with all the elements of the collection, organized by subfolders
+* `examples`: Circuit examples ready to use in Icestudio. Inside this examples there are some **special elements**:
+  * `00-Index.ice`:  Collection **indexe**. Here you will see some of the more important blocks that the collection contains
+  * `TESTs`: This is used by the **collection developer** for testing the different blocks. Everytime a block is added, it should be tested somehow. That tests are in that folder. This is not likely for the standar user, so you can skip it
+* `icons`: Here you will find the **SVG files** for the **icons** used in the collection blocks. You can edit them or create new icons from them  
+  * `block+icon`: Some of the **blocks in SVG**, for using them in your **documentations**. These are some examples:
+* `locale`: Folder with the English texts and their translation into other languages
+* `wiki`: Images used in this wiki
+
+
+This is the **Index** file:
+
+* **00-Index.ice**:
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/index.png)
+
+
+# Contributing to the collection
+
+Contributions are welcome! 😀️
+
+You can contribute in different manners:
+
+* **Adding new blocks**
+* **Translating** the collection to your language
+* **Migrating** the examples to more boards
+
+These are the **steps to follow** for contributing:
+
+1. Fork the icegates repo into your github account
+2. Clone it to your computer
+3. Install the collection as an external collection, so that you can access it from icestudio (See: [Other uses: External collection](#other-uses-external-collections))
+4. Create your own block (See [Creating new blocks](#creating-new-blocks))  
+5. Save it and click on **Tools/Collection/Reload** for using it and testing it
+6. Commit and push to your repo
+7. Emit a pull request
+
+## Important!
+
+* **The main language is English**: Create all your blocks and examples in English (the English text should be inside de .ice files). Then translate it to your local language (if you like), following the instructions mentioned here: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)  
+
+* The **icegate** collection is ONLY FOR LOGIC GATES. If you want to contribute with other type of blocks, do it in its corresponding collection (iceMux, iceRegs, iceFF....)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
