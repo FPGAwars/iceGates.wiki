@@ -460,13 +460,21 @@ This example is available on the `File/Examples/14-NAND-gate/Alhmabra-II/14-NAND
 
 ### Implementation
 
+The **NAND** gate is implemented by connecting the AND and NOT gates
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nand-03.png)
+
 ## NOR Gate
+
+The **NOR Gate** is an **OR gate** connected to a **NOT gate**. This gate is important because all the other can be implemented by connecting only NOR gates. This is a 2 inputs NOR gate:  
+
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-01.png)
 
 ### Example 15: NOR with buttons and one LED
 
 The **NOR Gate** is an **OR gate** connected to a **NOT gate**. This gate is important because all the other can be implemented by connecting only NOR gates. This is a 2 inputs NOR gate:  
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-01.png)
+
 
 ### Implementation
 
