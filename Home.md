@@ -475,8 +475,9 @@ The **NOR Gate** is an **OR gate** connected to a **NOT gate**. This gate is imp
 
 ### Example 15: NOR with buttons and one LED
 
-The **NOR Gate** is an **OR gate** connected to a **NOT gate**. This gate is important because all the other can be implemented by connecting only NOR gates. This is a 2 inputs NOR gate:  
+This example is available on the `File/Examples/14-NAND-gate/Alhmabra-II/14-NAND-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs NAND gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is only OFF when both buttons, SW1 and SW2 are pressed
 
+![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nand-02.png)  
 
 
 ### Implementation
