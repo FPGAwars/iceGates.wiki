@@ -95,7 +95,7 @@ The **standard AND gate** has **2 inputs**. But there are AND gates with more in
 
 This example is available on the `File/Examples/01-AND-gate/Alhmabra-II/01-AND-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs AND gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is only ON when both buttons, SW1 and SW2 are pressed
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-02.png)  
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-02.png)  
 
 #### Implementation
 
@@ -110,26 +110,26 @@ assign c = a & b;
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-03.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-03.png)
 
 
 ### Bus input AND
 
 The **AND gates** can also have the inputs as a **BUS**, instead of isolated wires. In this picture AND gates of **2**, **4** and **8 bits** input buses are shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-04.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-04.png)
 
 #### Example 2: And-bus2 buttons and LEDs
 
 In this example a **2-bit bus input AND** is shown. It is **equivalent to the example 1**: The LED is only turned on when the two buttons are pressed. But this time all the wires used are inside a 2-bit BUS, so the circuit is more compact and easy to read
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-05.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-05.png)
 
 #### Implementation
 
 All the BUS inpt ANDs are implemented using **standard ANDs** and **split** blocks. For example, this is the implementation of the BUS-AND2 gate:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-06.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-06.png)
 
 ### Bus enable AND
 
@@ -137,19 +137,19 @@ This type of ANDs are used for enabling/disabling a BUS. When the `en` input is 
 
 In this picture, three Bus-enable ANDs are shown: for 2, 4 and 8 bits Buses:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-07.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-07.png)
 
 #### Example 3: And-busen4  with a button and LEDs
 
 In this example an **AND-Busen4 gate** is used for enabling a **4-bits bus**. The 4-bits number 0xF (1111 in binary) go throug the AND gate only if the enable input is 1. When the pushbutton SW1 is pressed, the AND is enabled and the 0xF value is shown on the LEDs. When the button is not pressed, all the LEDs are off
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-08.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-08.png)
 
 #### Implementation
 
 Then AND Bus enable gates are implemented using **standard AND gates** and **split blocks**. The input bus is split into its individual wires. Each wire is ANDed with the enable input. In this figure it can be seen the implementation of the **AND-Busen4** gate:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-09.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-09.png)
 
 
 ### AND operator
@@ -165,14 +165,14 @@ The AND gate can be used as an operator between two numbers of equal size in bit
 
 In this figure the **AND-op4** gate is shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-10.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-10.png)
 
 
 #### Example 4: AND between two 4-bit numbers
 
 In this example the **AND-OP4** gate is used for doing and AND operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is alwais `1010`
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-11.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-11.png)
 
 #### Implementation
 
@@ -180,11 +180,11 @@ The **AND-opN** is implemented by spliting the two operators in their N wires, p
 joining the results into an output bus
 
 In this picture it is shown the implementation of the **AND-op4** gate. It is implemented by means of two AND-op2 gates
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-12.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-12.png)
 
 The **AND-op2** gate is implemented by means of two standard AND gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-13.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-13.png)
 
 ## OR gates
 
@@ -194,13 +194,13 @@ There are different types of Or Gates: Standard, Bus and Operator
 
 The **standard OR gate** has **2 inputs**. But there are OR gates with more inputs. In this figure, **OR gates** with **2**,**3** and **4** **inputs** are shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-01.png)
 
 #### Example 5: Or2 with buttons and LEDs
 
 This example is available on the `File/Examples/05-OR-gate/Alhmabra-II/05-OR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs OR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is ON when any of the buttons (or both) are pressed
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-02.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-02.png)
 
 #### Implementation
 
@@ -215,26 +215,26 @@ assign c = a | b;
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-03.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-03.png)
 
 
 ### Bus input OR
 
 The **OR gates** can also have the inputs as a **BUS**, instead of isolated wires. In this picture OR gates of **2**, **4** and **8 bits** input buses are shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-04.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-04.png)
 
 #### Example 6: Or-bus2 buttons and LEDs
 
 In this example a **2-bit bus input OR** is shown. It is **equivalent to the example 5**: The LED is ON when any of the buttons (or both) are pressed. But this time all the wires used are inside a 2-bit BUS, so the circuit is more compact and easy to read
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-05.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-05.png)
 
 #### Implementation
 
 All the BUS inpt ORs are implemented using **standard ORs** and **split** blocks. For example, this is the implementation of the BUS-OR2 gate:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-06.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-06.png)
 
 ### OR operator
 
@@ -249,14 +249,14 @@ The OR gate can be used as an operator between two numbers of equal size in bits
 
 In this figure the **OR-op4** gate is shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-07.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-07.png)
 
 
 #### Example 7: OR between two 4-bit numbers
 
 In this example the **OR-OP4** gate is used for doing and OR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is always `1010`
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-08.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-08.png)
 
 #### Implementation
 
@@ -264,11 +264,11 @@ The **OR-opN** is implemented by spliting the two operators in their N wires, pe
 joining the results into an output bus
 
 In this picture it is shown the implementation of the **OR-op4** gate. It is implemented by means of two OR-op2 gates
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-09.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-09.png)
 
 The **OR-op2** gate is implemented by means of two standard OR gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/or-10.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/or-10.png)
 
 ## NOT gates
 
@@ -278,13 +278,13 @@ There are two types of NOT Gates: Standard and Operator
 
 The **standard NOT gate** has only **1 input**: 
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/not-01.png)
 
 #### Example 8: NOT with button and a LED
 
 This example is available on the `File/Examples/08-NOT-gate/Alhmabra-II/08-NOT-button-LED menu`. It is an example of manually testing a **NOT** gate with one button and one **LED**, for the **Alhambra-II** ICE40 FPGA board. When the button is not pressed, LED is ON. When the button SW1 is pressed, the LED turns OFF
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-02.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/not-02.png)
 
 #### Implementation
 
@@ -297,7 +297,7 @@ assign q = ~a;
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-03.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/not-03.png)
 
 ### NOT Operator
 
@@ -311,13 +311,13 @@ The NOT gate can be used as an unary operator. What it does it to invert all the
 
 In this figure the **NOT-4** gate is shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-04.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/not-04.png)
 
 #### Example 9: NOT of a 4-bit number
 
 In this example the **NOT-4** gate is used for inverting the bits of a 4-bits number. If the buton is not pressed, the operand a is `0000`, so that all the **LEDs** are **ON**. When the button is pressed the operand is `0101`. The result is the number`1010` that is shown on the LEDS
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-05.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/not-05.png)
 
 #### Implementation
 
@@ -325,7 +325,7 @@ The **NOT-N** is implemented by spliting the input number into their **N wires**
 
 In this picture it is shown the implementation of the **NOT-4** gate. It is implemented by means of four standard NOT gates
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/not-06.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/not-06.png)
 
 ## XOR gates
 
@@ -335,13 +335,13 @@ There are two types of Xor Gates: Standard  and Operator
 
 The **standard XOR gate** has **2 inputs**:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xor-01.png)
 
 #### Example 10: XOR with buttons and one LED
 
 This example is available on the `File/Examples/10-XOR-gate/Alhmabra-II/10-XOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs XOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-02.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xor-02.png)
 
 #### Implementation
 
@@ -356,7 +356,7 @@ assign c = a ^ b;
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-03.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xor-03.png)
 
 
 ### XOR Operator
@@ -373,14 +373,14 @@ The XOR gate can be used as an operator between two numbers of equal size in bit
 In this figure the **XOR-op4** gate is shown:
 
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-04.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xor-04.png)
 
 
 #### Example 11: XOR between two 4-bit numbers
 
 In this example the **XOR-OP4** gate is used for doing and XOR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is always `1010`
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-05.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xor-05.png)
 
 #### Implementation
 
@@ -388,11 +388,11 @@ The **XOR-opN** is implemented by spliting the two operators in their N wires, p
 joining the results into an output bus
 
 In this picture it is shown the implementation of the **XOR-op4** gate. It is implemented by means of two XOR-op2 gates
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-06.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xor-06.png)
 
 The **XOR-op2** gate is implemented by means of two standard XOR gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xor-07.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xor-07.png)
 
 ## XNOR gate
 
@@ -402,13 +402,13 @@ There are two types of Xnor Gates: Standard  and Operator
 
 The **standard XNOR gate** has **2 inputs**:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xnor-01.png)
 
 #### Example 12: XNOR with buttons and one LED
 
 This example is available on the `File/Examples/12-XNOR-gate/Alhmabra-II/12-XNOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs XNOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-02.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xnor-02.png)
 
 #### Implementation
 
@@ -416,7 +416,7 @@ The XNOR gate is implemented using other blocks: the XOR and NOT
 
 You can **double click** on the block for displaying its implementation:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-03.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xnor-03.png)
 
 
 ### XNOR Operator
@@ -432,13 +432,13 @@ The XNOR gate can be used as an operator between two numbers of equal size in bi
 
 In this figure the **XNOR-op4** gate is shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-04.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xnor-04.png)
 
 #### Example 13: XNOR between two 4-bit numbers
 
 In this example the **XNOR-OP4** gate is used for doing and XNOR operation between two 4-bits number: a and b.  The b operator is `0000`. When the button SW1 is pressed, the operator b is `0011`. The operator a is always `1010`
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-05.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xnor-05.png)
 
 #### Implementation
 
@@ -447,54 +447,54 @@ joining the results into an output bus
 
 In this picture it is shown the implementation of the **XNOR-op4** gate. It is implemented by means of two XNOR-op2 gates
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-06.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xnor-06.png)
 
 The **XNOR-op2** gate is implemented by means of two standard XNOR gates, as shown in this figure:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/xnor-07.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/xnor-07.png)
 
 ## NAND Gate
 
 The **NAND Gate** is an **AND gate** connected to a **NOT gate**. This gate is important because all the other can be implemented by connecting only NANDs gates. This is a 2 inputs NAND gate:  
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nand-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/nand-01.png)
 
 ### Example 14: NAND with buttons and one LED
 
 This example is available on the `File/Examples/14-NAND-gate/Alhmabra-II/14-NAND-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs NAND gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is only OFF when both buttons, SW1 and SW2 are pressed
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nand-02.png)  
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/nand-02.png)  
 
 ### Implementation
 
 The **NAND** gate is implemented by connecting the AND and NOT gates
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nand-03.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/nand-03.png)
 
 ## NOR Gate
 
 The **NOR Gate** is an **OR gate** connected to a **NOT gate**. This gate is important because all the other can be implemented by connecting only NOR gates. This is a 2 inputs NOR gate:  
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/nor-01.png)
 
 ### Example 15: NOR with buttons and one LED
 
 This example is available on the `File/Examples/15-NOR-gate/Alhmabra-II/15-NOR-gate-buttons-LED menu`. It is an example of manually testing a **2-inputs NOR gate** with two **buttons** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is OFF when any button (or both) are pressed
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-02.png)  
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/nor-02.png)  
 
 
 ### Implementation
 
 The **NOR** gate is implemented by connecting the OR and NOT gates
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/nor-03.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/nor-03.png)
 
 # Translations
 
 The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/translations-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/translations-01.png)
 
 # Organization of the collection
 
@@ -514,7 +514,7 @@ This is the **Index** file:
 
 * **00-Index.ice**:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/index-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/index-01.png)
 
 
 # Contributing to the collection
