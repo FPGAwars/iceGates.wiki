@@ -66,7 +66,7 @@ In this collection you will find the **logic gates**. Use these blocks in your d
 
 These are examples of **some blocks** in this collection:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/intro-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/intro-01.png)
 
 # Installation in Icestudio  
 
@@ -88,7 +88,7 @@ There are different types of And Gates: Standard, Bus, Bus enable and Operator
 
 The **standard AND gate** has **2 inputs**. But there are AND gates with more inputs. In this figure, **AND gates** with **2**,**3** and **4** **inputs** are shown:
 
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/images/and-01.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/images/and-01.png)
 
 
 #### Example 1: And2 with buttons and LEDs
