@@ -1,4 +1,4 @@
-![](https://github.com/FPGAwars/iceGates/raw/master/wiki/Logo/iceGates-collection-github.png)
+![](https://github.com/FPGAwars/iceGates/blob/main/wiki/Logo/iceGates-collection-github.png)
 
 # Contents
 
